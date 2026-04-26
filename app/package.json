@@ -1,0 +1,9 @@
+{
+  "name": "bi-carteira-separado",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BI Carteira - Sistema Oficial separado para teste local",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
